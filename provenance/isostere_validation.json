@@ -1,0 +1,11 @@
+{
+  "rows": 10000,
+  "max_abs_Q_error": 2.9594104944408173e-12,
+  "max_abs_final_table_error": 0.0,
+  "method": "Stored per-temperature TSL coefficients; positive root; OLS ln(p) vs 1/T. No refit.",
+  "temperature_K": [
+    278,
+    288,
+    298
+  ]
+}

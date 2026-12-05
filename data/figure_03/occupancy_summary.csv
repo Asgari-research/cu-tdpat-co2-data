@@ -1,0 +1,16 @@
+stage,site,reported_fraction,position_sd,n_positions,plot_fraction
+L1,DMS1,0.862,,,0.862
+L1,DMS2,0.554,,,0.554
+L1,Linker pocket,0.0,,,0.0
+L1,Isolated Cu,0.0,,,0.0
+L1,Weak pocket,0.0,,,0.0
+L2,DMS1,1.0,,,1.0
+L2,DMS2,1.0,,,1.0
+L2,Linker pocket,0.488,0.20074278733410736,4.0,0.4875
+L2,Isolated Cu,0.379,0.006350852961085897,3.0,0.3786666666666667
+L2,Weak pocket,0.0,,,0.0
+L3,DMS1,1.0,,,1.0
+L3,DMS2,1.0,,,1.0
+L3,Linker pocket,0.785,0.2198597280085646,5.0,0.7846
+L3,Isolated Cu,0.382,,2.0,0.382
+L3,Weak pocket,0.214,,2.0,0.214

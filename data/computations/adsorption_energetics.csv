@@ -1,0 +1,13 @@
+model,quantity,DMS,CO2_kJ_mol,H2O_kJ_mol,two_H2O_total_kJ_mol,H2O_at_linker_kJ_mol
+periodic_partial,enthalpy,1,-48.3,-48.4,-96.2,
+periodic_partial,enthalpy,2,-39.8,-39.4,-84.7,
+periodic_partial,energy,1,-52,-54.3,-105.8,
+periodic_partial,energy,2,-43.6,-45.7,-93.9,
+periodic_full,energy,1,-53.7,-52.4,-113.8,
+periodic_full,energy,2,-44.6,-59.3,-102,
+cluster_dry,enthalpy,1,-41.8,-48.6,-103.2,-64.7
+cluster_dry,enthalpy,2,-41.4,-45.8,-91.8,-53.4
+cluster_4water,enthalpy,1,-31.6,-76.7,-170.4,
+cluster_4water,enthalpy,2,-29.9,-62.8,-134.5,
+cluster_4water,energy,1,-35.6,-88.3,-194.3,
+cluster_4water,energy,2,-34.3,-74.3,-157.8,

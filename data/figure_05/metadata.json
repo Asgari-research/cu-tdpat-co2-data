@@ -1,0 +1,20 @@
+{
+  "source": "Digitized embedded graph previews; original native intensities not inferred.",
+  "panel_5d": "Total air pressure.",
+  "panel_5e": "Manuscript legend 8.5, 7.0, 6.0, 4.8, 3.5, 1.5, 1.0 Torr. Full extracted table additionally contains 2.5 Torr; plotted subset follows figure legend.",
+  "hydration": {
+    "nominal_conditioning": "80% RH, near 0 C, approximately 2 h",
+    "dome": "open during humid-air cooling; closed below 0 C",
+    "appearance": "green powder",
+    "subsequent": "evacuated; CO2 spectra at 150 K",
+    "purpose": "retain accumulated water during evacuation before CO2 dosing"
+  },
+  "humid_SCXRD": {
+    "air_exposure_h": 24,
+    "hydration_indicator": "colour change under microscope",
+    "CO2_initial_dose_Torr": 600,
+    "dosing_duration": "brief",
+    "sealing": "flame-sealed capillary",
+    "diffraction_temperature_K": 102
+  }
+}

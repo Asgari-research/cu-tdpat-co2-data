@@ -1,0 +1,6 @@
+material,Qst_kJ_mol,coverage_definition,Cu_site_motif,source,doi_url,evidence_note,include_main_plot
+Cu-TDPAT (current work),49.42795150427659,near-zero loading,cooperative Cu-Cu double-metal site,Current supplied IsostericHeat.xlsx,,first available Qst point at loading 0.000487493 mmol/g,True
+Cu-BTT,30.7,zero coverage,single exposed Cu site in sodalite BTT,"Asgari et al., Chem. Sci. 2018, 9, 4579-4588",https://doi.org/10.1039/C8SC00971F,primary paper reports zero-coverage Qst = 30.7 kJ/mol for Cu-BTT,True
+Cu2(dobdc) / Cu-MOF-74,22.1,low coverage: 0.1 CO2 per Cu,single exposed Cu site in MOF-74 topology,"Queen et al., Chem. Sci. 2014, 5, 4569-4581",https://doi.org/10.1039/C4SC02064B,experimental low-coverage Qst at 0.1 CO2 per M2+; not strictly zero coverage,True
+Cu-BTTri,21.7,zero coverage,single exposed Cu site in sodalite BTTri,"Asgari et al., Chem. Mater. 2020, 32, 1526-1536",https://doi.org/10.1021/acs.chemmater.9b04631,primary paper reports zero-coverage Qst = 21.7 kJ/mol,True
+HKUST-1,20.3,zero coverage (specific pristine sample),conventional Cu paddlewheel OMS,"Vrtovec et al., Cryst. Growth Des. 2020, 20, 5455-5465",https://doi.org/10.1021/acs.cgd.0c00667,specific pristine sample reports 20.3 kJ/mol; literature values vary with sample/method,True

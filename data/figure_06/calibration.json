@@ -1,0 +1,34 @@
+{
+  "Dry": {
+    "filename": "dry_breakthrough.csv",
+    "origin_min": 9.58900710394,
+    "baseline": [
+      15.306125709827894,
+      855.2380952560412
+    ],
+    "scale": [
+      327234.36054096394,
+      2342447.619047617
+    ],
+    "start_row": 671,
+    "stop_row": 10604,
+    "stride": 11,
+    "append_last": false
+  },
+  "Humid": {
+    "filename": "humid_breakthrough.csv",
+    "origin_min": 187.08921629978667,
+    "baseline": [
+      30.272113348002573,
+      1689.0476193156228
+    ],
+    "scale": [
+      302886.1564580712,
+      2190009.9999995125
+    ],
+    "start_row": 15210,
+    "stop_row": 24685,
+    "stride": 18,
+    "append_last": true
+  }
+}

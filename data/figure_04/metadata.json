@@ -1,0 +1,28 @@
+{
+  "units": {
+    "wavenumber": "cm^-1",
+    "intensity": "arbitrary units",
+    "pressure": "Torr",
+    "evacuation_time": "min"
+  },
+  "source": "Supplied plotting tables; embedded graph previews extracted from original Origin project for visual comparison. Native worksheet arrays unavailable.",
+  "panel_4b_pressure_label": "9.0 Torr (manuscript); source table labelled 9.5 Torr. Intensity column unchanged.",
+  "panel_4c_time_labels": [
+    0,
+    4,
+    6,
+    8,
+    12,
+    16
+  ],
+  "panel_4c_source_preview_labels": [
+    0,
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "label_policy": "Manuscript labels are authoritative for redraw, not independent timing confirmation.",
+  "panel_4d": "Local Gaussian peak heights and bootstrap SD; relative heights, not crystallographic occupancy."
+}

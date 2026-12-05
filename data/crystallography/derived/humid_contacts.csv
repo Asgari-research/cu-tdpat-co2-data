@@ -1,0 +1,10 @@
+atom1,atom2,symmetry_atom2,distance_A,occupancy_atom1,occupancy_atom2,interpretation
+Cu01,Cu01,"-x+1/2,-y+1/2,-z+1/2",6.393202648033639,1,1,DMS1 candidate pair
+Cu02,Cu02,"-x,-y,z",6.899638671454714,1,1,DMS2 candidate pair
+O00D,Cu01,"x,y,z",2.2530300063680717,1,1,axial oxygen
+O00R,Cu03,"x,y,z",2.188079093847834,1,1,axial oxygen
+O00X,Cu04,"x,y,z",2.178631646827028,1,1,axial oxygen
+O1,Cu02,"x,y,z",2.2502345149012304,0.667(3),1,mixed-site oxygen
+O2,Cu02,"x,y,z",2.77819577829056,0.333(3),1,CO2 oxygen
+O3,H019,"-x,-y,-z",2.203110443243297,0.467(11),1,linker CO2 oxygen / riding H
+O01H,H019,"-x,-y,-z",2.2575050573628617,0.517(18),1,linker water-assigned oxygen / riding H

@@ -1,0 +1,92 @@
+{
+  "title": "Cooperative copper sites for CO₂ adsorption in a hydrated metal–organic framework",
+  "authors": [
+    {
+      "name": "Mehrdad Asgari",
+      "position": 1,
+      "affiliation_ids": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "name": "Hassan Abedini",
+      "position": 2,
+      "affiliation_ids": [
+        "a",
+        "d"
+      ]
+    },
+    {
+      "name": "Manuel Ceballos Guzman",
+      "position": 3,
+      "affiliation_ids": [
+        "e"
+      ]
+    },
+    {
+      "name": "Himan Dev Singh",
+      "position": 4,
+      "affiliation_ids": [
+        "a"
+      ]
+    },
+    {
+      "name": "Ilia Kochetygov",
+      "position": 5,
+      "affiliation_ids": [
+        "a",
+        "f"
+      ]
+    },
+    {
+      "name": "Timo Felder",
+      "position": 6,
+      "affiliation_ids": [
+        "a"
+      ]
+    },
+    {
+      "name": "Craig M. Brown",
+      "position": 7,
+      "affiliation_ids": [
+        "g",
+        "h"
+      ]
+    },
+    {
+      "name": "Bess Vlaisavljevich",
+      "position": 8,
+      "affiliation_ids": [
+        "i"
+      ]
+    },
+    {
+      "name": "Wendy Lee Queen",
+      "position": 9,
+      "affiliation_ids": [
+        "a"
+      ]
+    }
+  ],
+  "corresponding_author": "Wendy Lee Queen",
+  "publication_status": "Manuscript; publication identifiers to be added upon publication",
+  "affiliations": {
+    "a": "Laboratory for Functional Inorganic Materials (LFIM), Institute of Chemical Sciences and Engineering (ISIC), École Polytechnique Fédérale de Lausanne (EPFL), Lausanne 1015, Switzerland",
+    "b": "Department of Chemical Engineering and Biotechnology, University of Cambridge, Philippa Fawcett Drive, Cambridge CB3 0AS, UK",
+    "c": "Lucy Cavendish College, University of Cambridge, UK",
+    "d": "Department of Chemical Engineering, University of Science and Technology of Mazandaran, Behshahr 48518-78195, Iran",
+    "e": "Nanochemistry Department, Max Planck Institute for Solid State Research, Heisenbergstr. 1, 70569 Stuttgart, Germany",
+    "f": "Paul Scherrer Institut (PSI), Villigen CH-5232, Switzerland",
+    "g": "Department of Chemical and Biomolecular Engineering, University of Delaware, Newark, DE, 19716, USA",
+    "h": "NIST Center for Neutron Research, National Institute for Standards and Technology, Gaithersburg, MD, 20899, USA",
+    "i": "Department of Chemistry, University of South Dakota, Vermillion, South Dakota 57069, United States"
+  },
+  "abstract": "Open metal sites in metal–organic frameworks (MOFs) can bind CO₂ strongly, yet their affinity for water challenges adsorption from humid gas streams. Here we use Cu-TDPAT to examine how the spatial arrangement of neighbouring metal centres shapes this competition. Synchrotron single-crystal X-ray diffraction resolves CO₂ between two distinct pairs of opposing Cu²⁺ centres at just 50 Torr and 313 K, conditions relevant to post-combustion capture. The preferential occupation of these environments at low loading supports the assignment of two high-affinity contributions in the adsorption model, with enthalpy magnitudes of 50.5 and 40.3 kJ mol⁻¹. Guided by this structural picture, in situ infrared spectroscopy identifies a band near 2335 cm⁻¹ associated with the paired-metal environments, which persists during evacuation and reappears upon exposure to air and upon CO₂ dosing after deliberate hydration. Diffraction of the hydrated crystal provides a structural counterpart to this renewed adsorption: water occupies the shorter copper pair, whereas the more open pair also accommodates CO₂. Electronic-structure calculations suggest that the geometry favouring stronger dry CO₂ binding also promotes a favourable hydrogen-bonded water network, providing a molecular rationale for the contrasting guest configurations. Complementary breakthrough experiments show continued delay of CO₂ relative to N₂ under humid flow following partial hydration of the bed. Together, these findings identify metal-pair geometry and the chemistry of the surrounding pore as complementary design variables for molecular adsorption in hydrated porous solids.",
+  "repository": "cu-tdpat-co2-data",
+  "manuscript_data_repository": "https://github.com/Asgari-research/cu-tdpat-co2-data",
+  "release_date": "2026-12-05",
+  "crystallographic_models": 12,
+  "repository_scope": "compact"
+}

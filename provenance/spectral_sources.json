@@ -1,0 +1,12 @@
+{
+  "source_project_sha256": "d26531405b4347aa0b336ce2f4e30efc8830f581e82d146bb33430e7de5ed6ca",
+  "graph_mapping": {
+    "4a": "Graph39",
+    "4b": "Graph9",
+    "4c": "Graph37",
+    "5d": "Graph28",
+    "5e": "Graph30"
+  },
+  "extraction": "Find graph marker in original binary, extract subsequent PNG through IEND chunk. The original large binary is not distributed. Graph4 previews are visual provenance; dry plotting tables are the supplied source arrays. Graph5 previews are digitization inputs.",
+  "labels": "Use manuscript labels for time/pressure. Original graph metadata retained separately."
+}

@@ -1,0 +1,37 @@
+{
+  "source": "Author-supplied occupancy worksheet, lab_data, A1:F4, H3:K8 and H13:I19",
+  "sha256": "eeef96ce75f2ba36a71b465482600461ac6b228e229ca831e6a0c6254e07ddbb",
+  "aggregation": "Unweighted arithmetic mean; sample SD (STDEVA, numeric inputs, n-1); plot uses exact means where individual values available; other values as supplied.",
+  "missing_spread": "No positional SD assigned without independently refined positions; linked L3 pairs share FVAR and are reported with refinement SU only.",
+  "cif_mapping": {
+    "L1": "2307540",
+    "L2": "2307539",
+    "L3": "2307537"
+  },
+  "artwork_panel_box": [
+    1330,
+    505,
+    2008,
+    1004
+  ],
+  "linked_groups": [
+    {
+      "stage": "L3",
+      "site": "Isolated Cu",
+      "positions": [
+        "C2",
+        "C9"
+      ],
+      "refinement_su": 0.005
+    },
+    {
+      "stage": "L3",
+      "site": "Weak pocket",
+      "positions": [
+        "C5",
+        "C6"
+      ],
+      "refinement_su": 0.004
+    }
+  ]
+}

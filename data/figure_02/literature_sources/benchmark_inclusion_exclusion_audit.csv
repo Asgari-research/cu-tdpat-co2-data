@@ -1,0 +1,14 @@
+material_or_dataset,status,reason
+Cu-BTT,included,Cu framework; direct experimental zero-coverage Qst; conventional single-Cu OMS benchmark
+Cu-BTTri,included,Cu framework; direct experimental zero-coverage Qst; conventional single-Cu OMS benchmark
+Cu2(dobdc),included with dagger,"Cu framework; structurally characterized single-Cu OMS; value is low-coverage (0.1 CO2/Cu), not strict zero coverage"
+HKUST-1,included with variability note,canonical Cu paddlewheel OMS; selected primary source gives a direct pristine zero-coverage value; literature values vary with sample/method
+Cu-TDPAT historical 2012,secondary marker only,"same target material; historical zero-loading Qst cross-check, not an independent benchmark"
+Mg-/Ni-/Co-MOF-74,excluded from panel e,different metal chemistry; useful broad adsorption benchmarks but not matched Cu-site comparison
+Fe-BTTri / Fe-BTT,excluded from panel e,different metal chemistry
+UTSA-16,excluded,not a Cu framework; old package incorrectly labelled it Cu-based
+PCN-14,not used in validated main panel,Cu paddlewheel framework but old package value was not traced to a directly comparable experimental zero-coverage CO2 Qst during this rebuild
+NOTT-101,not used in validated main panel,Cu paddlewheel framework but old package value was not traced to a directly comparable experimental zero-coverage CO2 Qst during this rebuild
+Cu(TATB) and other specialized high-Qst Cu MOFs,not used,"panel e is a chemically matched representative conventional single-Cu OMS comparison, not an exhaustive Cu-MOF leaderboard; specialized pore/functional motifs can exceed Cu-TDPAT"
+Old uptake comparison,retired,Cu-TDPAT total capacity is not the central distinguishing feature and heterogeneous literature uptake conditions can distract from the cooperative-site thermodynamic story
+Old selectivity-Qst bubble map,retired,literature selectivities were not all demonstrated to use a harmonized definition/condition; replaced by internally consistent model-derived site decomposition

@@ -1,0 +1,33 @@
+model,source,space_group,_cell_length_a,_cell_length_b,_cell_length_c,_cell_angle_alpha,_cell_angle_beta,_cell_angle_gamma,_cell_volume,_cell_formula_units_Z,_chemical_formula_sum,_diffrn_ambient_temperature,_cell_measurement_temperature,_diffrn_radiation_wavelength,_diffrn_radiation_probe,_diffrn_measurement_device_type,_exptl_absorpt_correction_type,_exptl_absorpt_process_details,_computing_structure_solution,_computing_structure_refinement,_diffrn_reflns_number,_reflns_number_total,_reflns_number_gt,_diffrn_reflns_av_R_equivalents,_refine_ls_R_factor_gt,_refine_ls_R_factor_all,_refine_ls_wR_factor_ref,_refine_ls_goodness_of_fit_ref,_refine_ls_number_parameters,_refine_ls_number_restraints,_pd_proc_ls_prof_R_factor,_pd_proc_ls_prof_wR_factor,_refine_ls_goodness_of_fit_all
+Activated,data/crystallography/activated_1950131.cif,I 4/m,26.50040(10),26.50040(10),37.9967(4),90,90,90,26684.0(3),16,C27 H12 Cu3 N6 O12,293(2),293(2),0.78256,x-ray,dectris-CrysAlisPro-abstract goniometer imported dectris images,multi-scan,"
+CrysAlisPro, Agilent Technologies,
+Version 1.171.37.35 (release 13-08-2014 CrysAlis171 .NET)
+(compiled Aug 13 2014,18:06:01)
+Empirical absorption correction using spherical harmonics,
+ implemented in SCALE3 ABSPACK scaling algorithm.","ShelXT (Sheldrick, 2015)","ShelXL (Sheldrick, 2015)",54737,11097,8326,0.1586,0.1101,0.1443,0.2761,1.084,436,0,,,
+Synchrotron 50 Torr,data/crystallography/synchrotron_50_torr.cif,I 4/m,26.4875(2),26.4875(2),37.9692(8),90,90,90,26638.7(7),16,C27.48 H12 Cu3 N6 O12.96,313(2),313(2),0.6866,,dectris-CrysAlisPro-abstract goniometer imported dectris images,multi-scan,"
+CrysAlisPro 1.171.38.43 (Rigaku Oxford Diffraction, 2015)
+Empirical absorption correction using spherical harmonics,
+ implemented in SCALE3 ABSPACK scaling algorithm.","ShelXT (Sheldrick, 2015)","SHELXL 2018/3 (Sheldrick, 2015)",101194,17778,11552,0.1256,0.0693,0.0912,0.1888,0.930,463,2,,,
+Synchrotron L1,data/crystallography/synchrotron_l1.cif,I 4/m,26.5043(2),26.5043(2),38.1375(8),90,90,90,26790.7(7),16,C28.07 H12 Cu3 N6 O14.14,293(2),293(2),0.6866,,SNBL_Pilatus,,,"SHELXT 2014/4 (Sheldrick, 2014)","SHELXL 2018/3 (Sheldrick, 2015)",122221,23138,16384,0.0976,0.0622,0.0856,0.1578,0.951,477,0,,,
+Synchrotron L2,data/crystallography/synchrotron_l2.cif,I 4/m,26.5098(3),26.5098(3),38.1410(7),90,90,90,26804.3(8),16,C28.70 H12 Cu3 N6 O15.40,293(2),293(2),0.6866,,SNBL_Pilatus,,,"SHELXT 2014/4 (Sheldrick, 2014)","SHELXL 2018/3 (Sheldrick, 2015)",91380,16627,10846,0.1873,0.0901,0.1438,0.1962,1.062,521,18,,,
+Lab L1,data/crystallography/lab_l1_2307540.cif,I 4/m,26.5027(10),26.5027(10),38.0282(14),90,90,90,26711(2),16,C27.57 H12 Cu3 N6 O13.14,150.08,150(2),0.71073,,D8_Venture_Bruker,,,"SHELXT 2014/5 (Sheldrick, 2014)","SHELXL 2018/3 (Sheldrick, 2015)",150291,20687,15772,0.0490,0.0395,0.0644,0.1169,1.072,463,0,,,
+Lab L2,data/crystallography/lab_l2_2307539.cif,I 4/m,26.5528(9),26.5528(9),38.1430(15),90,90,90,26893(2),16,C30.83 H12 Cu3 N6 O19.67,150.08,150(2),0.71073,,Bruker_D8_Venture,,,"SHELXT 2018/2 (Sheldrick, 2018)","SHELXL 2018/3 (Sheldrick, 2015)",172436,16955,12549,0.0578,0.0424,0.0724,0.1307,1.123,609,35,,,
+Lab L3,data/crystallography/lab_l3_2307537.cif,I 4/m,26.6161(8),26.6161(8),38.0864(12),90,90,90,26981.0(18),16,C32.86 H12 Cu3 N6 O23.73,150,150(2),0.71073,,Bruker_D8_Ventire,,,"SHELXT 2018/2 (Sheldrick, 2018)","SHELXL 2018/3 (Sheldrick, 2015)",152043,19290,12701,0.0796,0.0570,0.1073,0.1793,1.072,622,24,,,
+Humid,data/crystallography/humid_co2_water.cif,I 4/m,26.7933(7),26.7933(7),38.0597(10),90,90,90,27322.3(16),16,C29.56425 H12 Cu3 N6 O24.008,101.95,102(2),0.71073,,Bruker_D8_Venture,multi-scan,"
+ SADABS 2016/2: Krause, L., Herbst-Irmer, R., Sheldrick G.M. & Stalke D.,
+ J. Appl. Cryst. 48 (2015) 3-10","SHELXT 2014/5 (Sheldrick, 2014)","ShelXL (Sheldrick, 2015)",171080,23245,14759,0.1124,0.0903,0.1457,0.2527,1.017,556,17,,,
+Neutron bare,data/crystallography/neutron_activated.cif,I 4/m,26.605788,26.605788,38.096751,90,90,90,26967.468,8,C54 H24 Cu6 N12 O24,,,,,,,,,,,,,,,,,,,,,,
+Neutron loaded,data/crystallography/neutron_co2_2307533.cif,I 4/m,26.601(3),26.601(3),38.124(5),90,90,90,26976(6),8,C56.321 H24 Cu6 N12 O28.643,10,10,2.07750,neutron,BT1,,,,"GSAS-II (Toby & Von Dreele, J. Appl. Cryst. 46, 544-549, 2013)",,5767,,,,,,,221,,0.02115,0.02432,1.078
+Activated reference 1950132,data/crystallography/activated_reference_1950132.cif,I 4/m,26.49170(10),26.49170(10),37.9804(4),90,90,90,26655.0(3),16,C27 H12 Cu3 N6 O12,293(2),293(2),0.78256,x-ray,dectris-CrysAlisPro-abstract goniometer imported dectris images,multi-scan,"
+CrysAlisPro, Agilent Technologies,
+Version 1.171.37.35 (release 13-08-2014 CrysAlis171 .NET)
+(compiled Aug 13 2014,18:06:01)
+Empirical absorption correction using spherical harmonics,
+ implemented in SCALE3 ABSPACK scaling algorithm.","ShelXT (Sheldrick, 2015)","ShelXL (Sheldrick, 2015)",54059,11087,8142,0.1659,0.1173,0.1558,0.2886,1.100,436,0,,,
+Activated reference 1950135,data/crystallography/activated_reference_1950135.cif,I 4/m,26.4555(2),26.4555(2),37.9347(5),90,90,90,26550.2(5),16,C27 H12 Cu3 N6 O12,293(2),293(2),0.78256,x-ray,dectris-CrysAlisPro-abstract goniometer imported dectris images,multi-scan,"
+CrysAlisPro, Agilent Technologies,
+Version 1.171.37.35 (release 13-08-2014 CrysAlis171 .NET)
+(compiled Aug 13 2014,18:06:01)
+Empirical absorption correction using spherical harmonics,
+ implemented in SCALE3 ABSPACK scaling algorithm.","ShelXT (Sheldrick, 2015)","ShelXL (Sheldrick, 2015)",52636,11033,7481,0.1765,0.1400,0.1929,0.3164,1.132,436,0,,,

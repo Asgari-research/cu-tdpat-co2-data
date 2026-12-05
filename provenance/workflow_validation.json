@@ -1,0 +1,50 @@
+[
+  {
+    "task": "audit_humid_cif",
+    "exit_code": 0
+  },
+  {
+    "task": "check_crystal_geometry",
+    "exit_code": 0
+  },
+  {
+    "task": "audit_original_fit",
+    "exit_code": 0
+  },
+  {
+    "task": "audit_all_crystals",
+    "exit_code": 0
+  },
+  {
+    "task": "plot_adsorption_fits",
+    "exit_code": 0
+  },
+  {
+    "task": "rebuild_occupancies",
+    "exit_code": 0
+  },
+  {
+    "task": "rebuild_figure6",
+    "exit_code": 0
+  },
+  {
+    "task": "rebuild_figure2",
+    "exit_code": 0
+  },
+  {
+    "task": "reconstruct_humid_spectra",
+    "exit_code": 0
+  },
+  {
+    "task": "update_figure6_integral",
+    "exit_code": 0
+  },
+  {
+    "task": "redraw_final_tables",
+    "exit_code": 0
+  },
+  {
+    "task": "update_figure4_panel",
+    "exit_code": 0
+  }
+]

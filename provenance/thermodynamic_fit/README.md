@@ -1,0 +1,1 @@
+Canonical source: Entropy/ in Isosteric_heat_of_adsortpion_fitting.zip. Original MATLAB scripts are retained as historical method evidence. For reproducibility use the Python scripts and stored fit coefficients; the original optimization is not rerun.

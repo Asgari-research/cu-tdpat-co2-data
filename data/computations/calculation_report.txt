@@ -1,0 +1,522 @@
+   Cooperative metal sites inside a metal organic
+
+   framework enable highly efficient and selective
+
+                                    CO2 capture
+
+             Mehrdad Asari, Bess Vlaisavljevich,∗ and Wendy Queen
+
+       Department of Chemistry, University of South Dakota, Vermillion, SD, 57069, USA
+
+                             E-mail: bess.vlaisavljevich@usd.edu
+
+
+
+Extended Computational Details
+
+Periodic Density Functional Theory. All periodic density functional theory (DFT) computa-
+tions were performed using the revised dispersion corrected DF2 functional, rev-vdW-DF2. 1 As
+an aside, the vdW-DF2 functional is known to overestimate bond and lattice distances; 2 there-
+fore, the rev-vdW-DF2 functional was developed by Hamada with the purpose of improving the
+geometries of vdW-DF2 while retaining similar treatment of dispersion interactions. All periodic
+DFT calculations were performed with the VASP 5.4.4 package. 3,4 The electron–ion interactions
+were described with the projector augmented wave (PAW) method developed by Blöchl 5 with an
+energy cutoff of 550 eV. Specifically, the PAW basis used includes Cu (4p3d), C (2s2p), O (2s2p),
+N (2s2p), and H (1s) electrons explicitly in the valence. A rhombohedral unit cell of Cu-TDPAT
+containing 480 atoms (24 metal centers) was used for all calculations. Each metal center has a
+d9 electron configuration. Antiferromagnetic coupling between the two Cu atoms in each node is
+assumed. The coupling between the two electrons in Cu paddlewheel complexes is expected to
+be weak. On-site Hubbard U corrections were employed for metal d electrons with a U value of
+
+
+                                               1
++3.8 for Cu. This choice of U value has been used in other open-metal site MOFs but was initially
+determined to reproduce the oxidation energies in the metal oxide. 6
+   Next, binding energy calculations are reported for water and CO2 in the Cu-TDPAT framework
+at CMS-1 and CMS-2. Electronic binding energies (∆EBE ) were calculated as
+
+
+                                 ∆EBE = Eguest+MOF − Eguest − EMOF                                 (1)
+
+   where Eguest+MOF is the total energy of the framework and bound guest, EMOF is the total energy
+of the MOF, and Eguest is the total energy of the guest. The atomic positions and lattice constants for
+the empty Cu-TDPAT framework was optimized with forces converged to 0.02 eV Å−1 . A cutoff
+in the plane-wave basis of 550 eV was used along with the Γ-Point sampling of reciprocal space.
+Electronic energies were converged to 1 × 10−7 a.u. Binding energies were computed first by only
+allowing only the Cu atoms in the framework and guest atoms to relax during the optimization
+to obtain Eguest+MOF . Subsequently, a full geometry optimization of the bound guest, framework
+atoms, and lattice parameters was performed to assess the impact of using the so-called rigid
+framework approximation. Enthalpies of binding are only reported when the rigid framework
+approximation is used via the usual harmonic approach. Harmonic vibrational frequencies could
+not be computed for the case where all atoms are optimized due to system size; therefore, only
+electronic binding energies are included. Initial guesses for the position of the guest at the two
+binding sites were taken from the diffraction experiments reported herein.
+   Density Functional Theory on Cluster Models. Through the course of studying water and
+CO2 binding with periodic DFT, the question of the importance of guest-guest interactions in this
+particular system arose. To study this further, cluster models were built to reduce the computa-
+tional cost, allowing additional conformations with more than one guest present simultaneously
+to be explored. Gas phase geometry optimizations were performed using density functional the-
+ory (DFT) as implemented in the Turbomole program package. 7 In the geometry optimizations,
+the PBE functional 8,9 was used in conjunction with the def2-TZVP basis sets for all atoms. 10,11
+Dispersion interactions are recovered through the use of Grimme’s D3 correction with Becke-
+
+                                                  2
+Johnson damping. 12,13 The resolution of the identity (RI) approximation was employed to reduce
+the cost of integral evaluation. The SCF energy was converged to 1 × 10−7 a.u., the Cartesian
+gradient is converged to 1 × 10−4 , and the so-called m4 grid was employed. Cluster models of
+CMS-1 and CMS-2 with 152 atoms each were truncated from the optimized periodic DFT struc-
+tures (Figure 1). Peripheral carboxylate groups that are no longer coordinating with Cu atoms
+were protonated to maintain an overall neutral charge on the cluster. The passivating protons,
+framework oxygen and copper atoms, and guest molecules were optimized, while the framework
+nitrogen and carbon atoms were kept fixed at the periodic DFT geometry. The binding energy is
+computed as noted in the above equation. Enthalpies of adsorption were computed by means of
+partial harmonic vibrational analysis. Specifically, binding energies and enthalpies were computed
+for the cluster models based on CMS-1 and CMS-2 adsorbing combinations of one CO2 molecule
+and up to six H2 O molecules (vida infra). To test the functional dependence, single-point calcula-
+tions were performed on the PBE-D3 optimized structures using three hybrid GGA or meta-hybrid
+GGA functionals: PBE0-D3, 12–14 TPSSh-D3, 12,13,15,16 and M06. 17 The def2-TZVP basis set was
+used on all atoms. 10,11 Single-point DFT calculations were performed to compute electronic bind-
+ing energies for adsorbing combinations of one CO2 molecule and up to two H2 O molecules (vida
+infra).
+
+
+
+
+Figure 1: Ball and stick representations of the 152 atom cluster models of the CMS-1 and CMS-2
+sites. Cu in orange, N in yellow, O in red, C in grey, and H in white.
+
+
+
+                                                3
+   DLPNO-MP2 on Cluster Models. Domain-based local pair-natural orbital (DLPNO) meth-
+ods allow for larger systems to be studied with wavefunction-based methods while achieving
+near DFT speed but retaining the desired accuracy. While DLPNO coupled cluster methods are
+available, 18–21 herein, second-order Moller-Plesset perturbation theory (DLPNO-MP2) calcula-
+tions were performed given the large size of the cluster models. 22 An unrestricted Hartree-Fock
+(UHF) reference was used in all cases, including on the closed-shell guest molecules to ensure
+an equivalent treatment of all species used to compute binding energies. Ferromagnetic coupling
+between copper centers was assumed, as in the DFT cluster computations. The default resolution
+of identity approach (RI) and PNO settings were used together with the cc-PVQZ/C auxiliary basis
+sets. Two sets of single-point calculations were performed. The first used the cc-pVDZ on all ele-
+ments, while the second used the cc-pVTZ basis sets on all elements. The two calculations allowed
+for a two-point extrapolation to the complete basis set (CBS) limit to be made. All DLPNO-MP2
+calculations were performed as implemented in the ORCA 5.0 program.
+
+
+
+Results and Discussion
+
+The results for periodic DFT will be discussed first followed by those for DFT and DLPNO-MP2
+calculations on the 152 atom cluster models. Specifically, the molecular geometries and binding
+energies are reported.
+
+
+Geometries from Periodic DFT
+
+Geometry optimizations were first performed for the evacuated framework, allowing all atomic
+positions and lattice constants to relax. Lattice constants of 26.618, 26.616, and 26.808 Å were
+obtained. Cu–Cu distances both within the Cu paddle wheel structure and across sites CMS-1 and
+CMS-2 are reported in Table 1 in good agreement with experiment. Structures were subsequently
+optimized with guest molecules adsorbed at either CMS-1 or CMS-2. Guests included a single
+CO2 molecule, a single H2 O molecule, or two H2 O molecules (one at each Cu center).
+
+
+                                                4
+Table 1: Selected DFT geometric parameters for the fully optimized structures with periodic DFT
+using the rev-vdW-DF2 functional.
+
+                       Site     Bare               CO2              H2 O           (H2 O)2
+        Cu · · · Cu   CMS-1     6.684              6.651            6.602           6.537
+        Cu − Cu             2.437 / 2.437      2.447 / 2.448    2.480 / 2.433   2.478 / 2.480
+       Cu − Oguest                –            2.709 / 2.706        2.277       2.299 / 2.287
+        Ow − Ow                   –                  –                –             3.077
+        Cu · · · Cu   CMS-2     7.014              6.999            6.923           6.900
+        Cu − Cu             2.440 / 2.440      2.449 / 2.449        2.484       2.491 / 2.482
+       Cu − Oguest                –            3.040 / 3.049        2.288       2.315 / 2.420
+        Ow − Ow                   –                  –                –             3.614
+
+
+Electronic Binding Energies and Heats of Adsorption from Periodic DFT
+
+The first approach to calculating guest adsorption in a MOF is to employ the so-called rigid frame-
+work approximation. The DFT electronic binding energies (Table 2) and binding enthalpies (Ta-
+ble 3) were computed for the adsorption of CO2 , one water, or two molecules at either the CMS-1 or
+CMS-2 sites. For CO2 , this can be compared to the measured isosteric heat of adsorption which was
++50.5 kJ/mol for CMS-1 and +40.3 kJ/mol for CMS-2. The rev-vdW-DF2 computed enthalpies of
+adsorption are −48.3 and −39.8 kJ/mol for CMS-1 and CMS-2, respectively, supporting the use of
+the rigid framework approximation and choice of computational method. Nevertheless, it is good
+practice to perform a full geometry optimization of the framework with the bound guest molecules
+to confirm that binding energies are not underestimated low due to using a rigid-framework. De-
+spite the fact that we cannot compute free energies using a full optimization, the electronic binding
+energies from a full optimization (Table 4) support the use of the rigid framework approximation
+in computing CO2 adsorption are only 1.7 and 1.0 kJ/mol lower when removing this constraint. On
+the other hand, water adsorption results in larger differences between the full optimization and the
+rigid-framework approximation (approximately 10 kJ/mol at either site). It is often the case that
+strongly binding guests are less well represented using a rigid framework. This result motivated
+the use of a cluster model for comparing water and CO2 adsorption at CMS-1 and CMS-2 where
+one could allow the structure to relax at the metal site and, with a significantly lower computational
+cost, introduce thermal corrections to predict binding enthalpies. The use of the cluster model will
+
+                                                  5
+also facilitate studying a larger number of water molecules at each site.
+
+Table 2: Periodic DFT electronic binding energies in kJ/mol at the CMS-1 and CMS-2 sites. The
+rigid framework approximation is employed. The binding energy for (H2 O)2 is the energy to
+coordinate both water molecules at the same time. The value per water molecule is reported in
+parentheses.
+
+                              Site     CO2      H2 O        (H2 O)2
+                             CMS-1     -52.0    -54.3   -105.8 (-52.9)
+                             CMS-2     -43.6    -45.7    -93.9 (-47.0)
+
+
+Table 3: Periodic DFT binding enthalpies in kJ/mol at the CMS-1 and CMS-2 sites. The rigid
+framework approximation is employed. The binding energy for (H2 O)2 is the energy to coordinate
+both water molecules at the same time. The value per water molecule is reported in parentheses.
+
+                               Site     CO2     H2 O       (H2 O)2
+                              CMS-1     -48.3   -48.4   -96.2 (-48.1)
+                              CMS-2     -39.8   -39.4   -84.7 (-42.4)
+
+
+Table 4: DFT electronic binding energies in kJ/mol at the CMS-1 and CMS-2 sites. A full geometry
+optimization was performed. The binding energy for (H2 O)2 is the energy to coordinate both water
+molecules simultaneously. The value per water molecule is reported in parentheses.
+
+                              Site     CO2      H2 O       (H2 O)2
+                             CMS-1     -53.7    -52.4   -113.8 (-56.9)
+                             CMS-2     -44.6    -59.3   -102.0 (-51.0)
+
+
+
+
+Binding Guest Molecules at CMS Sites in Cluster Models
+
+The adsorption of CO2 , one water, and two water molecules at CMS-1 and CMS-2 in a pristine
+and evacuated material was computed using the 152-atom cluster models (Figures 2 and 3). On a
+first inspection, the impact of the change in orientation of the two copper centers can be seen most
+readily for the adsorption of CO2 and when two waters are coordinated. The respective guests sit
+at slightly different angles to the metal centers and the two waters point towards one another to a
+different extent in the two sites. Specifically, the distance between the two water oxygen atoms is
++2.026 Å larger in CMS-2 compared to CMS-1 (Table 5). A similar manifestation of the different
+
+
+                                                 6
+coordination environments can be seen in the Cu-C distances when CO2 is adsorbed. In CMS-
+1, the distance is 2.733 A while in CMS-2 the distance is elongated by 0.309 Å to a distance of
+3.042 Å. Moreover, the orientation of CO2 within the pore is different in the two sites. This can be
+seen by the change in Cu-O-C angle which is 109.9◦ in CMS-1 but is reduced to 102.7◦ in CMS-2.
+The Cu-O distances for water are less sensitive to the CMS site or whether or not one or two water
+molecules are coordinated.
+
+    Table 5: Selected DFT (PBE-D3) geometric parameters for the 152 atom cluster models.
+
+                         Site     Bare          CO2           H2 O                (H2 O)2 at amine
+     Cu · · · Cu        CMS-1     6.660         6.640         6.596                    6.542
+     Cu − Cu                  2.452 /2.452 2.462 / 2.461 2.491 / 2.450             2.489 / 2.490
+    Cu − Oguest                     –       2.734 / 2.733     2.339                2.348 / 2.342
+     Ow − Ow                        –             –             –                      2.934
+ ∠CuOC or ∠CuOH                     –       109.9 / 109.9     103.8                 96.7 / 98.3
+     Cu · · · Cu        CMS-2     6.995         6.982         6.942                    6.879
+     Cu − Cu                  2.456 / 2.456 2.463 / 2.463 2.497 / 2.456            2.497 / 2.497
+    Cu − Oguest                     –       3.042 / 3.042     2.340                2.326 / 2.326
+     Ow − Ow                        –             –             –                      4.960
+ ∠CuOC or ∠CuOH                     –       102.7 / 102.7     107.6                110.7 / 110.6
+
+
+   If we return to the geometries obtained with periodic DFT (Table 1), the structural parameters
+associated with the framework atoms are in good agreement between the two models (Cu · · · Cu
+and Cu − Cu) regardless of whether a guest is present or not. Similarly the Cu − Oguest distances
+are consistent with periodic DFT. It is worth noting that when two H2 O molecules are adsorbed,
+a hydrogen bond is formed between them in the CMS-1 structure of the cluster model. The inter-
+action between these water molecules and their ability to interact with molecules at neighboring
+sites should also be examined. A more detailed study of different water arrangements was not
+performed with periodic DFT. Instead the role of hydrogen bonding was explored in by adding up
+to six waters at each cooperative metal site in the cluster models.
+   Prior to exploring the impact of adding additional water molecules, the DFT binding enthalpies
+were computed and the differences associated with the nature of the CMS site were assessed us-
+ing the PBE-D3 functional (Table 6). Despite the differences in binding geometry, the binding
+
+
+                                                  7
+Figure 2: The structures of CO2 , one water, and two water molecules coordinated in CMS-1.
+Selected Cu-O distances are included in Å.
+
+
+
+
+Figure 3: The structures of CO2 , one water, and two water molecules coordinated in CMS-2.
+Selected Cu-O distances are included in Å.
+
+
+enthalpies for CO2 in CMS-1 and CMS-2 differ by only 0.4 kJ/mol with values of -41.8 kJ/mol
+and -41.4 kJ/mol, respectively. These results are further from the experimental isosteric heats of
+adsorption for CO2 than predicted by periodic DFT. However, a different functional and dispersion
+correction was used. This point will be addressed further in the following sections. Turning to
+the water adsorption, slightly larger differences are observed for the coordination of the first water
+molecule with values of -48.6 kJ/mol for CMS-1 and -45.8 for CMS-1. Again, a slightly larger
+difference is observed when two water molecules are adsorbed resulting in binding energies per
+water molecule of -51.6 kJ/mol and -45.9 kJ/mol for CMS-1 and CMS-2, respectively. Recall that
+at CMS-1 a hydrogen bond between the two guests which would account for the shorter distance.
+   Through the course of the computations, some optimizations resulted in a water molecule mi-
+grating to the amine site. To further understand the importance of water coordination at the amine,
+binding energies were computed for a single water molecule coordinating to this site (Figure 4
+
+
+
+                                                  8
+and Table 6). The water molecule not only accepts a hydrogen bond from the amine N−H group,
+but forms a hydrogen bond with one of the oxygen atoms in the first coordination sphere of the
+metal center. The binding enthalpies were -64.7 and -53.4 kJ/mol at the amine site for CMS-1
+and CMS-2, respectively. This suggests water favors coordination at the amine site over the metal
+centers. The N − H · · · Ow ater hydrogen bond is 2.005 Å in CMS-1 and 1.816 Å in CMS-2. The
+Ow ater − H · · · OM OF hydrogen bond is shorter at 1.955 Å in CMS-1 and 1.820 Å in CMS-2.
+
+
+
+
+        Figure 4: The structures of water coordinated at the amine in CMS-1 and CMS-2.
+
+Table 6: PBE-D3 binding enthalpies in kJ/mol at the CMS-1 and CMS-2 sites in the cluster models.
+The binding enthalpy for (H2 O)2 is the energy to coordinate both water molecules simultaneously.
+The value per water molecule is reported in parentheses.
+
+                     Site     CO2     H2 O        (H2 O)2    H2 O at amine
+                    CMS-1     -41.8   -48.6   -103.2 (-51.6)     -64.7
+                    CMS-2     -41.4   -45.8    -91.8 (-45.9)     -53.4
+
+
+   Given that the differences in CO2 enthalpies of adsorption was different using rev-vdW-DF2
+in the periodic DFT computations compared to PBE-D3 in the cluster model, a series of single
+point calculations to assess the role of functional dependence and treatment of dispersion were
+undertaken (Table 7). The TPSSh-D3 and DLPNO-MP2 energies are similar to PBE-D3 with
+differences of only 1.0 and 0.9 kJ/mol between the two sites. On the other extreme, the PBE0-D3
+and M06 functionals suggest a difference of 7.6 and 4.4 kJ/mol, similar to the rev-vdW-DF2 results
+where a difference of 8.3 kJ/mol was obtained.
+
+                                                 9
+Table 7: DFT (def2-TZVP) and DLPNO-MP2 (DZ/TZ CBS extrapolation) electronic binding en-
+ergies in kJ/mol at the CMS-1 and CMS-2 sites in the cluster models on the PBE-D3 geometry.
+The binding energy for (H2 O)2 is the energy to coordinate both water molecules simultaneously.
+The value per water molecule is reported in parentheses.
+
+                Method  Site            CO2     H2 O       (H2 O)2     H2 O at amine
+                PBE-D3 CMS-1            -47.4   -58.7   -123.2 (-61.6)     -64.7
+                       CMS-2            -47.1   -56.2   -112.1 (-56.0)     -63.5
+              PBE0-D3  CMS-1            -59.2   -64.3   -135.0 (-67.5)     -62.3
+                       CMS-2            -51.6   -62.4   -125.5 (-62.8)     -59.5
+              TPSSh-D3 CMS-1            -49.6   -59.8   -124.0 (-62.0)     -59.6
+                       CMS-2            -48.6   -57.4   -115.1 (-57.5)     -57.6
+                M06    CMS-1            -42.5   -58.9   -124.2 (-62.1)     -56.4
+                       CMS-2            -38.1   -56.8   -113.8 (-56.9)     -53.7
+             DLPNO-MP2 CMS-1            -52.0   -62.9   -130.0 (-65.0)     -63.0
+                       CMS-2            -51.1   -62.1   -125.0 (-62.5)     -63.0
+
+
+Binding Guest Molecules at CMS Sites with Water Coordinated to the Amine
+
+Sites in Cluster Models
+
+One hypothesis based on the isolated binding enthaplies reported in Table 6 is that when water
+and CO2 are adsorbed, the first sites water molecules coordinate with are the amine sites (four
+per cluster model). The subsequent adsorption at the metal sites could be strengthened by the
+presence of guest-guest interactions, specifically hydrogen bonding, that is not included in the
+DFT binding energies computed thus far. To understand the impact of guest-guest interactions
+between these water molecules and the guests occupying CMS-1 and CMS-2, the binding energies
+were recomputed assuming the four amines sites are occupied prior to adsorption at the metal
+centers (Figures 5, 6, and 8),
+
+
+                           ∆EBE = Eguest+MOF@4water − Eguest − EMOF@4water                    (2)
+
+   The resulting CO2 binding enthalpies are weaker by approximately 10 kJ/mol compared to
+the the evacuated models (Table 9). Specifically, the CMS-1 and CMS-2 binding enthalpies are
+-31.6 and -29.9 kJ/mol, respectively. This could be due to the fact that the oxygen atoms in the
+first coordination sphere of copper are accepting hydrogen bonds for water molecules at the amine
+
+                                                 10
+site. This could have some electronic effect at the metal center, but may also simply introduce
+repulsive interactions between CO2 and a now more crowded pore (Figure 6). However, a strong
+stabilization is observed in both cases for the adsorption of water. A clear hydrogen bond network
+between the water at the metal centers and the amine sites is found (Figures 7 8). Let us consider
+the adsorption of the first additional water molecule. In Figure 9, the binding site are shown
+from a different view where the two additional hydrogen bonds can be seen. The water molecule
+in CMS-1 is involved in two interactions with OH· · · H interactions of 1.80 Å, while the water
+molecule at CMS-2 has two intearctions but they are asymmetric (one is 1.773 Å and the other
+is 1.880 Å). The corresponding adsorption enthalpies are -88.3 and -74.3 kJ/mol for CMS-1 and
+CMS-2, respectively. For CMS-1, this is a difference of 39.7 kJ/mol with respect to the adsorption
+energy with unoccupied amine sites, or 19.9 kJ/mol per additional hydrogen bond. In CMS-2,
+the adsorption enthapy was stabilized by 28.5 kJ/mol (14.3 per hydrogen bond). In CMS-1, the
+binding enthalpies per molecule for water adsorption is -85.2 kJ/mol, an increase of 33.6 kJ/mol
+due to the presence of hydrogen bonding interactions. That amounts to 8.4 kJ/mol per additional
+water molecule at an amine site.
+   This stabilization continues when a second water molecule is coordinated at the other metal
+center. The total binding enthalpy is -170.4 and -134.5 kJ/mol for CMS-1 and CMS-2, respectively.
+The per water molecule values are reported in Table 9); however, the energies per hydrogen bond
+are also important to consider. It should be emphasized that these are isolated structures and not
+a dynamic sampling of all possible hydrogen bonding patterns. Nevertheless, in these particular
+optimized structures, the water molecules coordinating to Cu are involved in 5 hydrogen bonds in
+CMS-1 but only 3 hydrogen bonds in CMS-2. It is possible that a fourth hydrogen bond could
+be formed in CMS-2, but with the configurational sampling undertaken thus far, a structure has
+not been converged. The difference in binding enthalpy for these structures per hydrogen bond
+is 13.4 kJ/mol and 14.2 kJ/mol in CMS-1 and CMS-2, respectively. Therefore, we argue that
+water is more stabilized at CMS-1 than it is as CMS-2, due to the possibility to form additional
+hydrogen bonding interactions. CO2 cannot engage in hydrogen bonding at either site. As such,
+
+
+                                               11
+the computations suggest that guest-guest interactions stablizing water in CMS-1 could contribute
+to the differences observed in water and CO2 adsorption at these sites. However, we strongly
+emphasize that other interactions could be occurring that have not been specifically considered in
+these models.
+
+
+
+
+     Figure 5: The structures of four waters coordinated at the amine in CMS-1 and CMS-2.
+
+
+
+
+Figure 6: The structures of CO2 adsorbed in the MOF when four waters are also coordinated at the
+amine sites in CMS-1 and CMS-2.
+
+
+
+
+                                               12
+Figure 7: The structures of one and two additional water molecules adsorbed in the MOF when
+four waters are also coordinated at the amine sites in CMS-1 and CMS-2.
+
+
+Table 8: DFT electronic binding energies in kJ/mol at the CMS-1 and CMS-2 sites in the cluster
+models with four water molecules are already coordinated to the neighboring amine sites. The
+binding energy for (H2 O)2 is the energy to coordinate the final two water molecules simultaneously.
+The value per water molecule is reported in parentheses.
+
+                              Site     CO2     H2 O       (H2 O)2
+                             CMS-1     -35.6   -88.3   -194.3 (-97.2)
+                             CMS-2     -34.3   -74.3   -157.8 (-78.9)
+
+
+
+
+Figure 8: The structures for CMS-1 and CMS-2 with two water molecules adsorbed at each Cu
+center and four waters located at the amine sites.
+
+
+                                                13
+Figure 9: The structure of a single water molecule coordinated at the metal center in CMS-1 and
+CMS-2, in the presence of four water molecules at the neighboring amine sites. This view is rotated
+from the one shown previously. Hydrogen bond distances are included in Å.
+
+
+
+
+Figure 10: The structure of two water molecules coordinated at the metal center in CMS-1 and
+CMS-2, in the presence of four water molecules at the neighboring amine sites. This view is
+rotated from the one shown previously.
+
+
+
+
+                                                14
+Table 9: DFT binding enthalpies in kJ/mol at the CMS-1 and CMS-2 sites in the cluster models
+with four water molecules already coordinated to the neighboring amine sites. The binding energy
+for (H2 O)2 is the energy to coordinate the final two water molecules simultaneously. The value per
+water molecule is reported in parentheses.
+
+                              Site     CO2     H2 O       (H2 O)2
+                             CMS-1     -31.6   -76.7   -170.4 (-85.2)
+                             CMS-2     -29.9   -62.8   -134.5 (-67.3)
+
+
+
+
+                                                15
+References
+
+ (1) Hamada, I. van der Waals density functional made accurate. Phys. Rev. B 2014, 89, 121103.
+
+ (2) Lee, K.; Murray, E. D.; Kong, L.; Lundqvist, B. I.; Langreth, D. C. Higher-accuracy van der
+     Waals density functional. Phys. Rev. B 2010, 82, 081101.
+
+ (3) Kresse, G.; Furthmüller, J. Efficiency of ab-initio total energy calculations for metals and
+     semiconductors using a plane-wave basis set. Comput. Mater. Sci. 1996, 6, 15–50.
+
+ (4) Kresse, G.; Furthmüller, J. Efficient iterative schemes for ab initio total-energy calculations
+     using a plane-wave basis set. Phys. Rev. B 1996, 54, 11169–11186.
+
+ (5) Blöchl, P. E. Projector augmented-wave method. Phys. Rev. B 1994, 50, 17953–17979.
+
+ (6) Wang, L.; Maxisch, T.; Ceder, G. Oxidation energies of transition metal oxides within the
+     GGA + U framework. Phys. Rev. B 2006, 73, 195107.
+
+ (7) Ahlrichs, R. et al. turbomole, version 7.3, Universität Karlsruhe. 2018.
+
+ (8) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient Approximation Made Simple.
+     Phys. Rev. Lett. 1996, 77, 3865–3868.
+
+ (9) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient Approximation Made Simple
+     [Phys. Rev. Lett. 77, 3865 (1996)]. Phys. Rev. Lett. 1997, 78, 1396–1396.
+
+(10) Weigend, F.; Häser, M.; Patzelt, H.; Ahlrichs, R. RI-MP2: optimized auxiliary basis sets and
+     demonstration of efficiency. Chem. Phys. Lett. 1998, 294, 143–152.
+
+(11) Weigend, F.; Ahlrichs, R. Balanced basis sets of split valence, triple zeta valence and quadru-
+     ple zeta valence quality for H to Rn: Design and assessment of accuracy. Phys. Chem. Chem.
+     Phys. 2005, 7, 3297–3305.
+
+
+
+
+                                                 16
+(12) Grimme, S.; Antony, J.; Ehrlich, S.; Krieg, H. A consistent and accurate ab initio parametriza-
+     tion of density functional dispersion correction (DFT-D) for the 94 elements H-Pu. J. Chem.
+     Phys. 2010, 132, 154104.
+
+(13) Grimme, S.; Ehrlich, S.; Goerigk, L. Effect of the damping function in dispersion corrected
+     density functional theory. J. Comput. Chem. 2011, 32, 1456–1465.
+
+(14) Adamo, C.; Barone, V. Toward reliable density functional methods without adjustable param-
+     eters: The PBE0 model. J. Chem. Phys. 1999, 110, 6158–6170.
+
+(15) Tao, J.; Perdew, J. P.; Staroverov, V. N.; Scuseria, G. E. Climbing the Density Functional
+     Ladder: Nonempirical Meta–Generalized Gradient Approximation Designed for Molecules
+     and Solids. Phys. Rev. Lett. 2003, 91, 146401.
+
+(16) Staroverov, V. N.; Scuseria, G. E.; Tao, J.; Perdew, J. P. Comparative assessment of a new
+     nonempirical density functional: Molecules and hydrogen-bonded complexes. J. Chem. Phys.
+     2003, 119, 12129–12137.
+
+(17) Zhao, Y.; Truhlar, D. G. The M06 Suite of Density Functionals for Main Group Thermo-
+     chemistry, Thermochemical Kinetics, Noncovalent Interactions, Excited States, and Transi-
+     tion Elements: Two New Functionals and Systematic Testing of Four M06-Class Functionals
+     and 12 other Functionals. Theor. Chem. Acc. 2008, 120, 215–241.
+
+(18) Riplinger, C.; Neese, F. An Efficient and Near Linear Scaling Pair Natural Orbital Based
+     Local Coupled Cluster Method. J. Chem. Phys. 2013, 138, 034106.
+
+(19) Riplinger, C.; Sandhoefer, B.; Hansen, A.; Neese, F. Natural Triple Excitations in Local
+     Coupled Cluster Calculations with Pair Natural Orbitals. J. Chem. Phys. 2013, 139, 134101.
+
+(20) Liakos, D. G.; Sparta, M.; Kesharwani, M. K.; Martin, J. M. L.; Neese, F. Exploring the
+     Accuracy Limits of Local Pair Natural Orbital Coupled-Cluster Theory. J. Chem. Theory.
+     Comput. 2015, 11, 1525–1539.
+
+
+                                                17
+(21) Liakos, D. G.; Neese, F. Is It Possible To Obtain Coupled Cluster Quality Energies at near
+     Density Functional Theory Cost? Domain-Based Local Pair Natural Orbital Coupled Cluster
+     vs Modern Density Functional Theory. J. Chem. Theory. Comput. 2015, 11, 4054–4063.
+
+(22) Pinski, P.; Riplinger, C.; Valeev, E. F.; Neese, F. Sparse maps—A systematic infrastructure for
+     reduced-scaling electronic structure methods. I. An efficient and simple linear scaling local
+     MP2 method that uses an intermediate basis of pair natural orbitals. J. Chem. Phys. 2015,
+     143, 034108.
+
+
+
+
+                                                18
+

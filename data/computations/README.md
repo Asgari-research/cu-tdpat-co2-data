@@ -1,0 +1,2 @@
+# Electronic-structure data
+Numerical energies, enthalpies and geometry are transcribed from the June 2023 calculation report (`calculation_report.txt`). Pair-water energies refer to two molecules. These are reported simulation results: original DFT inputs and outputs were not retained. The corresponding illustrations are provided in `figures/supporting/`. No new electronic-structure calculation is represented by this repository.

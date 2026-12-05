@@ -1,0 +1,16 @@
+stage,site,reported_fraction
+L1,DMS1,0.862
+L1,DMS2,0.554
+L1,Linker pocket,0
+L1,Isolated Cu,0
+L1,Weak pocket,0
+L2,DMS1,1
+L2,DMS2,1
+L2,Linker pocket,0.488
+L2,Isolated Cu,0.379
+L2,Weak pocket,0
+L3,DMS1,1
+L3,DMS2,1
+L3,Linker pocket,0.785
+L3,Isolated Cu,0.382
+L3,Weak pocket,0.214

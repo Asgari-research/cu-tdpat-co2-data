@@ -1,0 +1,56 @@
+quantity,calculated,reported,tolerance,passed
+Lab L1 CO2/cell,9.112000000000023,9.112,0.0005,True
+Lab L1 CO2/Cu,0.18983333333333383,0.18983333333333383,1e-10,True
+Lab L1 uptake,0.7091667100634356,0.7091667100634373,1e-10,True
+Lab L2 CO2/cell,61.375999999999976,61.376,0.0005,True
+Lab L2 CO2/Cu,1.2786666666666662,1.2786666666666662,1e-10,True
+Lab L2 uptake,4.776757681832025,4.7767576818320245,1e-10,True
+Lab L3 CO2/cell,93.83999999999992,93.84,0.0005,True
+Lab L3 CO2/Cu,1.9549999999999983,1.9549999999999983,1e-10,True
+Lab L3 uptake,7.303358655877172,7.303358655877165,1e-10,True
+Synchrotron 50 Torr CO2/cell,7.684000000000026,7.684,0.0005,True
+Synchrotron 50 Torr CO2/Cu,0.16008333333333388,0.16008333333333388,1e-10,True
+Synchrotron 50 Torr uptake,0.5980286435609569,0.5980286435609589,1e-10,True
+Humid CO2/cell,41.02800000000002,41.028,0.0005,True
+Humid CO2/Cu,0.8547500000000005,0.8547500000000005,1e-10,True
+Humid uptake,3.193118061949367,3.193118061949369,1e-10,True
+Neutron loaded CO2/cell,18.608000000000004,18.608,0.0005,True
+Neutron loaded CO2/Cu,0.38766666666666677,0.38766666666666677,1e-10,True
+Neutron loaded uptake,1.4482192867493864,1.4482192867493866,1e-10,True
+Humid water-assigned oxygen/cell,110.07200000000006,110.072,0.0005,True
+Synchrotron guest count from site fractions,7.683999999999999,7.684,0.0005,True
+Laboratory L1 DMS1 share percent,75.68042142230027,75.68,0.01,True
+lab_l1_2307540.cif DMS1 distance,6.546662432301944,6.547,0.0005,True
+lab_l1_2307540.cif DMS2 distance,6.902897983708505,6.903,0.0005,True
+activated_1950131.cif DMS1 distance,6.591464058381729,6.591,0.0005,True
+activated_1950131.cif DMS2 distance,6.913795111990792,6.914,0.0005,True
+synchrotron_50_torr.cif DMS1 distance,6.541914504310453,6.542,0.0005,True
+synchrotron_50_torr.cif DMS2 distance,6.8829024919819375,6.883,0.0005,True
+humid_co2_water.cif DMS1 distance,6.39320264803364,6.393,0.0005,True
+humid_co2_water.cif DMS2 distance,6.899638671454714,6.9,0.0005,True
+O00Y Cu-O,2.6352950436137648,2.635,0.0005,True
+O01G Cu-O,2.93328149300783,2.933,0.0005,True
+L2 Linker pocket mean,0.4875,0.488,0.000501,True
+L2 Linker pocket sample SD,0.2007427873341074,0.201,0.000501,True
+L2 Isolated Cu mean,0.37866666666666665,0.379,0.000501,True
+L2 Isolated Cu sample SD,0.006350852961085889,0.006,0.000501,True
+L3 Linker pocket mean,0.7846,0.785,0.000501,True
+L3 Linker pocket sample SD,0.2198597280085646,0.22,0.000501,True
+Near-zero loading Qst,49.42795150427659,49.4,0.05,True
+DMS1 enthalpy magnitude,50.5,50.5,0.05,True
+"DMS1 extrapolated saturation at 313 K, 50 Torr",0.7825820686265977,0.783,0.0005,True
+DMS2 enthalpy magnitude,40.3,40.3,0.05,True
+"DMS2 extrapolated saturation at 313 K, 50 Torr",0.06975023526654343,0.07,0.0005,True
+Remaining sites enthalpy magnitude,24.6,24.6,0.05,True
+"Extrapolated total uptake at 313 K, 50 Torr",0.7248276765835457,0.725,0.0005,True
+Last DMS band relative height,0.6640297414290285,0.664,0.0005,True
+DMS1 periodic enthalpy,-48.3,-48.3,0.05,True
+DMS1 additional water-pair stabilisation,67.2,67.2,0.05,True
+DMS2 periodic enthalpy,-39.8,-39.8,0.05,True
+DMS2 additional water-pair stabilisation,42.7,42.7,0.05,True
+CO2 t1% retention,74.01962267621398,74.02,0.006,True
+CO2 t50% retention,97.42105194522904,97.42,0.006,True
+Delta t1% retention,72.08247803601,72.08,0.006,True
+Delta t10% retention,66.17512591582597,66.18,0.006,True
+front sharpness retention,89.32418275010978,89.32,0.006,True
+contrast area (0-110 min) retention,61.99172099941901,61.99,0.006,True

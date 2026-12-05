@@ -1,0 +1,5 @@
+temperature_K,measurement_date,sample_weight_g,standard_volume_cm3,dead_volume_cm3,instrument_file_name,source_file
+278,17/04/12,0.091,24.502,18.484,CuTDPAT_CO2adsorption_278K.DAT,CO2_278K.csv
+288,17/04/13,0.091,24.502,18.331,CuTDPAT_CO2adsorption_288K.DAT,CO2_288K.csv
+298,17/04/14,0.091,24.502,18.191,CuTDPAT_CO2adsorption_298K.DAT,CO2_298K.csv
+308,17/04/15,0.091,24.502,18.059,CuTDPAT_CO2adsorption_308K.DAT,CO2_308K.csv

@@ -1,0 +1,34 @@
+{
+  "figure_03.png": {
+    "size": [
+      2008,
+      1004
+    ],
+    "rgb_sha256": "d69980e58e2cf553be996d8f7101a3fb6d0573471553bfef2bd764859bc47f2c",
+    "file_sha256": "20928d3c90bf6e8836c153b141b89eac4295742b7a31c94c8593c15dc19a0bed"
+  },
+  "figure_04.png": {
+    "size": [
+      1418,
+      1257
+    ],
+    "rgb_sha256": "667b60cdbd6b799a15a93a9e2a289ec7f0687856066857a5158f7027968c5d16",
+    "file_sha256": "5de6a610fc7930657a2564171775734d5d54d053e8f4e5a3459cc832ac31fc1c"
+  },
+  "figure_05.png": {
+    "size": [
+      2008,
+      2245
+    ],
+    "rgb_sha256": "45ec227093ded468a1718df0765799f3e7e48d230e23c53d5c739468ddfb170d",
+    "file_sha256": "29a42b57ed13afb808dc6cf305953282f8c8ac260c02f92158f285857a95af57"
+  },
+  "figure_06.png": {
+    "size": [
+      2126,
+      1182
+    ],
+    "rgb_sha256": "f1d8dfee8cded089212aa8e085f49ecfb3b2b20f9f29f55ccbb1bcb5e9382d54",
+    "file_sha256": "c435a9a7382612a9727413697f7cffbcc19257fa3082c89379e6858a2b89914c"
+  }
+}

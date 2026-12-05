@@ -1,0 +1,8 @@
+category,file,numeric_columns,max_abs_error,passed
+figure_6,dry_breakthrough.csv,4,3.9334224766207626e-10,True
+figure_6,humid_breakthrough.csv,4,4.533688979790895e-10,True
+figure_6,co2_threshold_times.csv,2,4.453681867744308e-11,True
+figure_6,dynamic_separation_delay.csv,3,3.707611995196203e-11,True
+figure_6,fixed_time_outlet_protection.csv,3,5.17559328727657e-11,True
+figure_6,retention.csv,3,9.178791060548974e-11,True
+artwork_pixel_comparison,figure_06.png,,,True

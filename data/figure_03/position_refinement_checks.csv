@@ -1,0 +1,17 @@
+stage,site,atom_label,refined_fraction,refinement_occupancy
+L2,Linker pocket,C5,0.298,0.298(7)
+L2,Linker pocket,C1,0.405,0.405(6)
+L2,Linker pocket,C3,0.48,0.480(10)
+L2,Linker pocket,C01L,0.767,0.767(6)
+L2,Isolated Cu,C2,0.375,0.375(5)
+L2,Isolated Cu,C10,0.375,0.375(5)
+L2,Isolated Cu,C17,0.386,0.386(7)
+L3,Linker pocket,C4,0.537,0.537(8)
+L3,Linker pocket,C10,0.587,0.587(8)
+L3,Linker pocket,C1,0.799,0.799(11)
+L3,Linker pocket,C01Q,1.0,1
+L3,Linker pocket,C01L,1.0,1
+L3,Isolated Cu,C2,0.382,0.382(5)
+L3,Isolated Cu,C9,0.382,0.382(5)
+L3,Weak pocket,C5,0.214,0.214(4)
+L3,Weak pocket,C6,0.214,0.214(4)

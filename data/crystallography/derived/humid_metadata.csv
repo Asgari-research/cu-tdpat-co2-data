@@ -1,0 +1,25 @@
+tag,literal_value
+_cell_length_a,26.7933(7)
+_cell_length_b,26.7933(7)
+_cell_length_c,38.0597(10)
+_cell_volume,27322.3(16)
+_cell_formula_units_Z,16
+_cell_measurement_temperature,102(2)
+_diffrn_ambient_temperature,101.95
+_diffrn_radiation_wavelength,0.71073
+_diffrn_measurement_device_type,Bruker_D8_Venture
+_exptl_absorpt_correction_type,multi-scan
+_diffrn_reflns_number,171080
+_reflns_number_total,23245
+_reflns_number_gt,14759
+_diffrn_reflns_av_R_equivalents,0.1124
+_refine_ls_R_factor_gt,0.0903
+_refine_ls_R_factor_all,0.1457
+_refine_ls_wR_factor_ref,0.2527
+_refine_ls_goodness_of_fit_ref,1.017
+_refine_ls_number_parameters,556
+_refine_ls_number_restraints,17
+_refine_diff_density_max,3.994
+_refine_diff_density_min,-1.351
+_chemical_formula_sum,'C29.56425 H12 Cu3 N6 O24.008'
+_chemical_formula_weight,1025.97

@@ -1,0 +1,5 @@
+,"Table 1- The derived saturation capacity, enthalpy of adsorption and enthropy of adsorption for 3 different adsorption sites",,,,,,,,
+,Site 1 (DMS_1),,,Site 2 (DMS_2),,,Remaining sites,,
+,qsat,-ΔHads,ΔSads,qsat,-ΔHads,ΔSads,qsat,-ΔHads,ΔSads
+,(mmol/g),(kJ/mol),(kJ/(mol.K)),(mmol/g),(kJ/mol),(kJ/(mol.K)),(mmol/g),(kJ/mol),(kJ/(mol.K))
+,0.62,50.5,-223.9,0.32,40.3,-223.5,20.95,24.6,-189.7

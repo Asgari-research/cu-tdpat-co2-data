@@ -1,0 +1,13 @@
+element_type,element_id,x1,y1,x2,y2,radius,label,sublabel,fill_hex,line_hex,line_width,notes
+framework_box,framework,0.09,0.18,0.91,0.84,0.06,,,#F8FAFC,#CBD5E1,1.2,rounded framework boundary
+site_node,DMS1,0.3,0.63,,,0.085,DMS1,strong cooperative Cu-Cu,#8B1E1E,#FFFFFF,1.3,strongest double-metal site
+site_node,DMS2,0.66,0.63,,,0.085,DMS2,secondary Cu-Cu,#C94B0C,#FFFFFF,1.3,secondary double-metal site
+site_node,remaining,0.49,0.34,,,0.085,other,weaker framework,#6B7C93,#FFFFFF,1.3,remaining sites
+edge,DMS1-DMS2,0.3,0.63,0.66,0.63,,,,,#CBD5E1,2.0,conceptual connection
+edge,DMS1-remaining,0.3,0.63,0.49,0.34,,,,,#CBD5E1,2.0,conceptual connection
+edge,DMS2-remaining,0.66,0.63,0.49,0.34,,,,,#CBD5E1,2.0,conceptual connection
+arrow,CO2_left,0.05,0.87,0.23,0.7,,CO2,,,#475569,1.2,incoming CO2
+arrow,CO2_right,0.96,0.86,0.73,0.7,,CO2,,,#475569,1.2,incoming CO2
+arrow,CO2_top,0.5,0.95,0.5,0.72,,CO2,,,#475569,1.2,incoming CO2
+text,CO2_label,0.5,0.92,,,,CO2,,,#334155,,central gas label
+text,interpretation_text,0.5,0.08,,,,Global TSL interpretation,links uptake to site-resolved thermodynamics,,#334155,,explanatory text

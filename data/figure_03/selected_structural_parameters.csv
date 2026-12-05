@@ -1,0 +1,18 @@
+state,site,quantity,value,standard_uncertainty,unit,source
+L1,DMS1,Cu-Cu,6.547,0.001,angstrom,author artwork; central value from CIF
+L1,DMS2,Cu-Cu,6.903,0.001,angstrom,author artwork; central value from CIF
+L1,DMS1,Cu-O,2.635,0.001,angstrom,author artwork; central value from CIF
+L1,DMS2,Cu-O,2.933,0.002,angstrom,author artwork; central value from CIF
+50 Torr,DMS1,Cu-Cu,6.542,0.001,angstrom,original manuscript; central value from CIF
+50 Torr,DMS2,Cu-Cu,6.883,0.001,angstrom,original manuscript; central value from CIF
+50 Torr,DMS1,occupancy,0.713,0.009,fraction,CIF C01F
+50 Torr,DMS2,occupancy,0.495,0.012,fraction,CIF C11
+L2,Linker pocket,O-H minimum,2.313,,angstrom,model-generated H position; author artwork central value
+L2,Linker pocket,O-H maximum,2.755,,angstrom,model-generated H position; author artwork central value
+Activated,DMS1,Cu-Cu,6.591,0.002,angstrom,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"
+Activated,DMS2,Cu-Cu,6.914,0.003,angstrom,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"
+Humid,DMS1,Cu-Cu,6.393,0.001,angstrom,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"
+Humid,DMS2,Cu-Cu,6.9,0.001,angstrom,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"
+Humid,DMS2,Cu-O,2.778,0.003,angstrom,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"
+L3,Isolated Cu,occupancy,0.382,0.005,fraction,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"
+L3,Weak pocket,occupancy,0.214,0.004,fraction,"Manuel Ceballos, annotated manuscript/SI, 1 Dec 2026"

@@ -1,0 +1,43 @@
+{
+  "experiment": "Fixed-bed breakthrough at 313 K",
+  "source": "Experimental protocol supplied by coauthor Himan Dev Singh; run-specific masses corroborated by original acquisition identifiers.",
+  "temperature_K": 313,
+  "nominal_flow_mL_min": 2,
+  "conditioning_duration_h": 2,
+  "gas_ratio_N2_CO2": [
+    85,
+    15
+  ],
+  "gas_ratio_basis": "N2 and CO2 components (excluding water)",
+  "detector": "Hiden HPR-20 mass spectrometer",
+  "bed_preparation": "Activated Cu-TDPAT mixed with glass beads; dry bed packed in glovebox.",
+  "glass_bead_diameter_um": 108,
+  "dry": {
+    "adsorbent_mass_mg": 184,
+    "glass_bead_mass_mg": 184,
+    "conditioning_gas": "dry He",
+    "feed": "dry N2/CO2 (85:15)"
+  },
+  "humid": {
+    "adsorbent_mass_mg": 180,
+    "adsorbent_mass_source": "original acquisition identifier",
+    "glass_bead_mass_mg": null,
+    "conditioning_gas": "humid He",
+    "conditioning_RH_percent": 80,
+    "feed": "N2/CO2 (85:15) humidified to 80% RH",
+    "feed_RH_percent": 80,
+    "initial_bed_state": "partially hydrated, not fully water-saturated",
+    "selected_front": "second N2 front in retained acquisition; existing analysis selection"
+  },
+  "fully_saturated_control": {
+    "RH_percent": 80,
+    "observation": "CO2 and N2 breakthrough together after complete water saturation, as reported by experimenter.",
+    "quantitative_data_in_package": false,
+    "included_in_figure_6": false
+  },
+  "total_pressure_bar": null,
+  "flow_reference_conditions": null,
+  "column_dimensions": null,
+  "wet_basis_mole_fractions": null,
+  "interpretation": "All reported dynamic indices use the original dry and partially hydrated humid runs. No numerical curve or values have been inferred for the separate fully water-saturated control."
+}
